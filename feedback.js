@@ -1,5 +1,4 @@
-// Вставьте адрес развернутого веб-приложения с окончанием /exec.
-const endpoint = "";
+const endpoint = "https://script.google.com/macros/s/AKfycbyiQHxQuwcV4pnEyTatEsSyTXTY-O_BavjQ42XzxSg5imvUBYfKbuKvE2vwt2KSHb-Z/exec";
 const form = $("form"),
   statusLine = $("[role=status]"),
   submitButton = $("form button");

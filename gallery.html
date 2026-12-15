@@ -1,0 +1,1050 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Медиагалерея — PERM 1.0</title>
+    <meta
+      name="description"
+      content="Город и край в разные времена года. Выберите тему или откройте фотографию на весь экран."
+    />
+    <link rel="icon" href="perm.svg" />
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="main.js"></script>
+    <script defer src="gallery.js"></script>
+  </head>
+  <body id="top">
+    <header>
+      <a class="logo" href="index.html"
+        ><img src="perm.svg" alt="" />PERM</a
+      >
+      <nav>
+        <a href="index.html">Главная</a><a href="history.html">История</a
+        ><a href="places.html">Достопримечательности</a
+        ><a href="culture.html">Культура</a><a href="nature.html">Природа</a
+        ><a href="routes.html">Маршруты</a
+        ><a href="gallery.html" aria-current="page">Галерея</a>
+      </nav>
+      <div class="actions">
+        <a href="contacts.html#atlas"
+          ><svg
+            width="20"
+            height="22"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+          >
+            <path d="M20 10q0 5-8 12Q4 15 4 10a8 8 0 1 1 16 0Z" />
+            <circle cx="12" cy="10" r="2.7" /></svg
+          ><b>Карта</b></a
+        ><button aria-expanded="false" aria-label="Меню" id="toggle">
+          <i></i><i></i>
+        </button>
+      </div>
+      <div id="menu" hidden>
+        <a href="index.html">Главная</a><a href="history.html">История</a
+        ><a href="places.html">Достопримечательности</a
+        ><a href="culture.html">Культура</a><a href="nature.html">Природа</a
+        ><a href="routes.html">Маршруты</a
+        ><a href="identity.html">Пермский характер</a
+        ><a href="gallery.html" aria-current="page">Галерея</a
+        ><a href="contacts.html">Контакты</a>
+      </div>
+    </header>
+    <main>
+      <div
+        class="sub"
+        style="--image: url(&quot;387.webp&quot;)"
+      >
+        <small>PERM 1.0 &nbsp; / &nbsp; Галерея</small>
+        <h1>Медиагалерея</h1>
+        <p>
+          Город и край в разные времена года. Выберите тему или откройте
+          фотографию на весь экран.
+        </p>
+      </div>
+      <section class="wrap reveal">
+        <small></small>
+        <h2>Фотографии</h2>
+        <div class="filters" id="categories">
+          <button>Все</button><button>Зима</button><button>Панорамы</button
+          ><button>Архитектура</button><button>Искусство</button
+          ><button>Набережная</button><button>История</button
+          ><button>Природа</button><button>Промышленность</button
+          ><button>Лето</button>
+        </div>
+        <div class="grid">
+          <button class="tile" data-cat="Зима">
+            <img
+              loading="lazy"
+              src="0.webp"
+              alt="Зимняя эспланада"
+            /><strong>Зимняя эспланада</strong></button
+          ><button class="tile" data-cat="Панорамы">
+            <img
+              loading="lazy"
+              src="32.webp"
+              alt="Красавинский мост с высоты"
+            /><strong>Красавинский мост с высоты</strong></button
+          ><button class="tile" data-cat="Архитектура">
+            <img
+              loading="lazy"
+              src="64.webp"
+              alt="Дом Грибушина"
+            /><strong>Дом Грибушина</strong></button
+          ><button class="tile" data-cat="Искусство">
+            <img
+              loading="lazy"
+              src="375.webp"
+              alt="Работа Бориса Матросова на Каме"
+            /><strong>Работа Бориса Матросова на Каме</strong></button
+          ><button class="tile" data-cat="Набережная">
+            <img
+              loading="lazy"
+              src="195.webp"
+              alt="Зимний спуск к Каме"
+            /><strong>Зимний спуск к Каме</strong></button
+          ><button class="tile" data-cat="История">
+            <img
+              loading="lazy"
+              src="134.webp"
+              alt="Оперный театр на открытке"
+            /><strong>Оперный театр на открытке</strong></button
+          ><button class="tile" data-cat="Природа">
+            <img
+              loading="lazy"
+              src="108.webp"
+              alt="Утро над Усьвой"
+            /><strong>Утро над Усьвой</strong></button
+          ><button class="tile" data-cat="Промышленность">
+            <img
+              loading="lazy"
+              src="21.webp"
+              alt="Завод в Мотовилихе"
+            /><strong>Завод в Мотовилихе</strong></button
+          ><button class="tile" data-cat="Панорамы">
+            <img
+              loading="lazy"
+              src="387.webp"
+              alt="Вечерние улицы Перми"
+            /><strong>Вечерние улицы Перми</strong></button
+          ><button class="tile" data-cat="Лето">
+            <img
+              loading="lazy"
+              src="137.webp"
+              alt="Лето на эспланаде"
+            /><strong>Лето на эспланаде</strong></button
+          ><button class="tile" data-cat="Набережная">
+            <img
+              loading="lazy"
+              src="199.webp"
+              alt="Огни набережной"
+            /><strong>Огни набережной</strong></button
+          ><button class="tile" data-cat="Архитектура">
+            <img
+              loading="lazy"
+              src="52.webp"
+              alt="Соборная мечеть"
+            /><strong>Соборная мечеть</strong></button
+          ><button class="tile" data-cat="История">
+            <img
+              loading="lazy"
+              src="63.webp"
+              alt="Особняк Грибушина в прошлом"
+            /><strong>Особняк Грибушина в прошлом</strong></button
+          ><button class="tile" data-cat="Искусство">
+            <img
+              loading="lazy"
+              src="39.webp"
+              alt="Музей современного искусства PERMM"
+            /><strong>Музей современного искусства PERMM</strong></button
+          ><button class="tile" data-cat="Промышленность">
+            <img
+              loading="lazy"
+              src="121.webp"
+              alt="Промышленный горизонт Перми"
+            /><strong>Промышленный горизонт Перми</strong></button
+          ><button class="tile" data-cat="Зима">
+            <img
+              loading="lazy"
+              src="75.webp"
+              alt="Каменный город под снегом"
+            /><strong>Каменный город под снегом</strong></button
+          ><button class="tile" data-cat="Лето">
+            <img
+              loading="lazy"
+              src="67.webp"
+              alt="Мотовилихинский трамвай"
+            /><strong>Мотовилихинский трамвай</strong></button
+          ><button class="tile" data-cat="Природа">
+            <img
+              loading="lazy"
+              src="81.webp"
+              alt="Ветлан над Вишерой"
+            /><strong>Ветлан над Вишерой</strong>
+          </button>
+        </div>
+        <dialog aria-label="Просмотр фотографии">
+          <button aria-label="Закрыть">×</button><img alt="" />
+          <div>
+            <button aria-label="Назад">←</button><span></span
+            ><button aria-label="Вперёд">→</button>
+          </div>
+        </dialog>
+      </section>
+      <section class="wrap reveal">
+        <small></small>
+        <h2>Видео</h2>
+        <div class="grid two">
+          <div>
+            <video
+              controls
+              playsinline
+              preload="none"
+              poster="0.webp"
+              aria-label="Город и сцена"
+              src="0.mp4"
+            ></video>
+            <h3>Город и сцена</h3>
+            <p>24 секунды · Фоторассказ без звука</p>
+            <a class="out" href="0.mp4">Открыть MP4 ↗</a>
+          </div>
+          <div>
+            <video
+              controls
+              playsinline
+              preload="none"
+              poster="108.webp"
+              aria-label="Скалы и реки Прикамья"
+              src="1.mp4"
+            ></video>
+            <h3>Скалы и реки Прикамья</h3>
+            <p>24 секунды · Фоторассказ без звука</p>
+            <a class="out" href="1.mp4">Открыть MP4 ↗</a>
+          </div>
+        </div>
+      </section>
+      <section id="sources" class="wrap reveal">
+        <small>Материалы проекта</small>
+        <h2>Источники</h2>
+        <a
+          class="out"
+          target="_blank"
+          rel="noopener"
+          href="https://www.gorodperm.ru/"
+          >Администрация Перми ↗</a
+        >
+        ·
+        <a
+          class="out"
+          target="_blank"
+          rel="noopener"
+          href="https://permkrai.ru/"
+          >Пермский край ↗</a
+        >
+        ·
+        <a
+          class="out"
+          target="_blank"
+          rel="noopener"
+          href="https://visitperm.ru/about/"
+          >Туристический портал ↗</a
+        >
+        ·
+        <a
+          class="out"
+          target="_blank"
+          rel="noopener"
+          href="https://www.prlib.ru/"
+          >Президентская библиотека ↗</a
+        >
+        ·
+        <a
+          class="out"
+          target="_blank"
+          rel="noopener"
+          href="https://xn--80akjecbnucidn.xn--p1ai/map/kamennyy-gorod/"
+          >Природные территории ↗</a
+        >
+        ·
+        <a
+          class="out"
+          target="_blank"
+          rel="noopener"
+          href="https://www.vishersky.ru/"
+          >Вишерский заповедник ↗</a
+        >
+        ·
+        <a
+          class="out"
+          target="_blank"
+          rel="noopener"
+          href="https://vesti-perm.ru/publications/4de00f57-91b3-48f1-ba27-fba0426fcfcb"
+          >Статус пещеры ↗</a
+        >
+        ·
+        <a
+          class="out"
+          target="_blank"
+          rel="noopener"
+          href="https://depfin.gorodperm.ru/index.php?f=history&amp;w=info"
+          >История наместничества ↗</a
+        >
+        ·
+        <a
+          class="out"
+          target="_blank"
+          rel="noopener"
+          href="https://permartmuseum.ru/page/contacts"
+          >Галерея ↗</a
+        >
+        ·
+        <a
+          class="out"
+          target="_blank"
+          rel="noopener"
+          href="https://museum.perm.ru/"
+          >Краеведческий музей ↗</a
+        >
+        <details>
+          <summary>Авторы фотографий и лицензии</summary>
+          <p>
+            Wikimedia Commons. Ссылки ведут к оригиналам. Для сайта изменены
+            размеры, формат и кадрирование. Производные изображения
+            распространяются на условиях оригиналов.
+          </p>
+          <p>
+            <img loading="lazy" src="0.webp" alt="" /><a
+              class="out"
+              target="_blank"
+              rel="noopener"
+              href="https://commons.wikimedia.org/wiki/File:%D0%94%D1%80%D0%B0%D0%BC-%D1%82%D0%B5%D0%B0%D1%82%D1%80.jpg"
+              >0. Дмитрий ↗</a
+            >
+            ·
+            <a
+              class="out"
+              target="_blank"
+              rel="noopener"
+              href="https://creativecommons.org/licenses/by-sa/4.0/"
+              >CC BY-SA 4.0 ↗</a
+            >
+          </p>
+          <p>
+            <img loading="lazy" src="3.webp" alt="" /><a
+              class="out"
+              target="_blank"
+              rel="noopener"
+              href="https://commons.wikimedia.org/wiki/File:Perm._Meshkov_House_P6231951_2575.jpg"
+              >3. Alexxx1979 ↗</a
+            >
+            ·
+            <a
+              class="out"
+              target="_blank"
+              rel="noopener"
+              href="https://creativecommons.org/licenses/by-sa/4.0/"
+              >CC BY-SA 4.0 ↗</a
+            >
+          </p>
+          <p>
+            <img loading="lazy" src="4.webp" alt="" /><a
+              class="out"
+              target="_blank"
+              rel="noopener"
+              href="https://commons.wikimedia.org/wiki/File:%D0%9F%D0%B5%D1%80%D0%BC%D1%8C_%D0%A1%D0%BF%D0%B0%D1%81%D0%BE-%D0%9F%D1%80%D0%B5%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D1%81%D0%BA%D0%B8%D0%B9_%D0%BA%D0%B0%D1%84%D0%B5%D0%B4%D1%80%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D1%81%D0%BE%D0%B1%D0%BE%D1%80_01.jpg"
+              >4. SunTW ↗</a
+            >
+            ·
+            <a
+              class="out"
+              target="_blank"
+              rel="noopener"
+              href="https://creativecommons.org/licenses/by-sa/4.0/"
+              >CC BY-SA 4.0 ↗</a
+            >
+          </p>
+          <p>
+            <img loading="lazy" src="9.webp" alt="" /><a
+              class="out"
+              target="_blank"
+              rel="noopener"
+              href="https://commons.wikimedia.org/wiki/File:Perm_asv2019-05_img66_Motovilikha_Pond.jpg"
+              >9. A.Savin ↗</a
+            >
+            ·
+            <a
+              class="out"
+              target="_blank"
+              rel="noopener"
+              href="https://artlibre.org/licence/lal/en/"
+              >FAL ↗</a
+            >
+          </p>
+          <p>
+            <img loading="lazy" src="12.webp" alt="" /><a
+              class="out"
+              target="_blank"
+              rel="noopener"
+              href="https://commons.wikimedia.org/wiki/File:%D0%A0%D0%B0%D0%B7%D0%BC%D0%B0%D1%85%D0%BD%D0%B8%D0%BD._%D0%92%D0%B8%D0%B4_%D0%9F%D0%B5%D1%80%D0%BC%D0%B8_%281832%29.jpg"
+              >12. Павел Емельянович Размахнин (1796-1835) ↗</a
+            >
+            ·
+            <a
+              class="out"
+              target="_blank"
+              rel="noopener"
+              href="https://creativecommons.org/publicdomain/mark/1.0/"
+              >Public domain ↗</a
+            >
+          </p>
+          <p>
+            <img loading="lazy" src="13.webp" alt="" /><a
+              class="out"
+              target="_blank"
+              rel="noopener"
+              href="https://commons.wikimedia.org/wiki/File:Sergei_Mikhailovich_Prokudin-Gorskii_-_Razguliai%2C_outskirts_of_the_city_of_Perm_%281910%29.jpg"
+              >13. Sergei Prokudin-Gorskii(1863–1944) ↗</a
+            >
+            ·
+            <a
+              class="out"
+              target="_blank"
+              rel="noopener"
+              href="https://creativecommons.org/publicdomain/mark/1.0/"
+              >Public domain ↗</a
+            >
+          </p>
+          <p>
+            <img loading="lazy" src="21.webp" alt="" /><a
+              class="out"
+              target="_blank"
+              rel="noopener"
+              href="https://commons.wikimedia.org/wiki/File:Motovilikha_Plant_%281900s%29.jpg"
+              >21. Автор неизвестен ↗</a
+            >
+            ·
+            <a
+              class="out"
+              target="_blank"
+              rel="noopener"
+              href="https://creativecommons.org/publicdomain/mark/1.0/"
+              >Public domain ↗</a
+            >
+          </p>
+          <p>
+            <img loading="lazy" src="29.webp" alt="" /><a
+              class="out"
+              target="_blank"
+              rel="noopener"
+              href="https://commons.wikimedia.org/wiki/File:Perm_asv2019-05_img23_Kama_River.jpg"
+              >29. A.Savin ↗</a
+            >
+            ·
+            <a
+              class="out"
+              target="_blank"
+              rel="noopener"
+              href="https://artlibre.org/licence/lal/en/"
+              >FAL ↗</a
+            >
+          </p>
+          <p>
+            <img loading="lazy" src="31.webp" alt="" /><a
+              class="out"
+              target="_blank"
+              rel="noopener"
+              href="https://commons.wikimedia.org/wiki/File:Perm_asv2019-05_img76_Kama_River.jpg"
+              >31. A.Savin ↗</a
+            >
+            ·
+            <a
+              class="out"
+              target="_blank"
+              rel="noopener"
+              href="https://artlibre.org/licence/lal/en/"
+              >FAL ↗</a
+            >
+          </p>
+          <p>
+            <img loading="lazy" src="32.webp" alt="" /><a
+              class="out"
+              target="_blank"
+              rel="noopener"
+              href="https://commons.wikimedia.org/wiki/File:Krasavinsky_bridge_2022_-_4.jpg"
+              >32. Vyacheslav Bukharov ↗</a
+            >
+            ·
+            <a
+              class="out"
+              target="_blank"
+              rel="noopener"
+              href="https://creativecommons.org/licenses/by-sa/4.0/"
+              >CC BY-SA 4.0 ↗</a
+            >
+          </p>
+          <p>
+            <img loading="lazy" src="39.webp" alt="" /><a
+              class="out"
+              target="_blank"
+              rel="noopener"
+              href="https://commons.wikimedia.org/wiki/File:PERMM_2023.jpg"
+              >39. CheNadya ↗</a
+            >
+            ·
+            <a
+              class="out"
+              target="_blank"
+              rel="noopener"
+              href="https://creativecommons.org/publicdomain/zero/1.0/"
+              >CC0 ↗</a
+            >
+          </p>
+          <p>
+            <img loading="lazy" src="41.webp" alt="" /><a
+              class="out"
+              target="_blank"
+              rel="noopener"
+              href="https://commons.wikimedia.org/wiki/File:Perm_Opera_and_Ballet_Theatre%2C_2007.jpg"
+              >41. D V S ↗</a
+            >
+            ·
+            <a
+              class="out"
+              target="_blank"
+              rel="noopener"
+              href="https://creativecommons.org/licenses/by/3.0/"
+              >CC BY 3.0 ↗</a
+            >
+          </p>
+          <p>
+            <img loading="lazy" src="47.webp" alt="" /><a
+              class="out"
+              target="_blank"
+              rel="noopener"
+              href="https://commons.wikimedia.org/wiki/File:Perm_asv2019-05_img32_Perm-I_station.jpg"
+              >47. A.Savin ↗</a
+            >
+            ·
+            <a
+              class="out"
+              target="_blank"
+              rel="noopener"
+              href="https://artlibre.org/licence/lal/en/"
+              >FAL ↗</a
+            >
+          </p>
+          <p>
+            <img loading="lazy" src="52.webp" alt="" /><a
+              class="out"
+              target="_blank"
+              rel="noopener"
+              href="https://commons.wikimedia.org/wiki/File:Perm_asv2019-05_img48_Cathedral_Mosque.jpg"
+              >52. A.Savin ↗</a
+            >
+            ·
+            <a
+              class="out"
+              target="_blank"
+              rel="noopener"
+              href="https://artlibre.org/licence/lal/en/"
+              >FAL ↗</a
+            >
+          </p>
+          <p>
+            <img loading="lazy" src="63.webp" alt="" /><a
+              class="out"
+              target="_blank"
+              rel="noopener"
+              href="https://commons.wikimedia.org/wiki/File:Gribushin%27s_House_%28Perm%29.jpg"
+              >63. Автор неизвестен ↗</a
+            >
+            ·
+            <a
+              class="out"
+              target="_blank"
+              rel="noopener"
+              href="https://creativecommons.org/publicdomain/mark/1.0/"
+              >Public domain ↗</a
+            >
+          </p>
+          <p>
+            <img loading="lazy" src="64.webp" alt="" /><a
+              class="out"
+              target="_blank"
+              rel="noopener"
+              href="https://commons.wikimedia.org/wiki/File:Gribushin_House_%282008%2C_Perm%2C_center%29.jpg"
+              >64. Dan Stolyarov ↗</a
+            >
+            ·
+            <a
+              class="out"
+              target="_blank"
+              rel="noopener"
+              href="https://creativecommons.org/licenses/by-sa/3.0/"
+              >CC BY-SA 3.0 ↗</a
+            >
+          </p>
+          <p>
+            <img loading="lazy" src="67.webp" alt="" /><a
+              class="out"
+              target="_blank"
+              rel="noopener"
+              href="https://commons.wikimedia.org/wiki/File:Perm_asv2019-05_img70_tram_in_Motovilikha.jpg"
+              >67. A.Savin ↗</a
+            >
+            ·
+            <a
+              class="out"
+              target="_blank"
+              rel="noopener"
+              href="https://artlibre.org/licence/lal/en/"
+              >FAL ↗</a
+            >
+          </p>
+          <p>
+            <img loading="lazy" src="71.webp" alt="" /><a
+              class="out"
+              target="_blank"
+              rel="noopener"
+              href="https://commons.wikimedia.org/wiki/File:Usva_110830_0353.jpg"
+              >71. Andrei Chugunov ↗</a
+            >
+            ·
+            <a
+              class="out"
+              target="_blank"
+              rel="noopener"
+              href="https://creativecommons.org/licenses/by-sa/4.0/"
+              >CC BY-SA 4.0 ↗</a
+            >
+          </p>
+          <p>
+            <img loading="lazy" src="73.webp" alt="" /><a
+              class="out"
+              target="_blank"
+              rel="noopener"
+              href="https://commons.wikimedia.org/wiki/File:%D0%9A%D0%B0%D0%BC%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9_%D0%B3%D0%BE%D1%80%D0%BE%D0%B4.jpg"
+              >73. ЭСТи22 ↗</a
+            >
+            ·
+            <a
+              class="out"
+              target="_blank"
+              rel="noopener"
+              href="https://creativecommons.org/licenses/by-sa/4.0/"
+              >CC BY-SA 4.0 ↗</a
+            >
+          </p>
+          <p>
+            <img loading="lazy" src="75.webp" alt="" /><a
+              class="out"
+              target="_blank"
+              rel="noopener"
+              href="https://commons.wikimedia.org/wiki/File:20190324_Perm_Territory_Russia.jpg"
+              >75. SunTW ↗</a
+            >
+            ·
+            <a
+              class="out"
+              target="_blank"
+              rel="noopener"
+              href="https://creativecommons.org/licenses/by-sa/4.0/"
+              >CC BY-SA 4.0 ↗</a
+            >
+          </p>
+          <p>
+            <img loading="lazy" src="80.webp" alt="" /><a
+              class="out"
+              target="_blank"
+              rel="noopener"
+              href="https://commons.wikimedia.org/wiki/File:%D0%92%D0%B8%D0%B4_%D0%BD%D0%B0_%D0%B3._%D0%9F%D0%BE%D0%BB%D1%8E%D0%B4%D0%BE%D0%B2_%D0%BA%D0%B0%D0%BC%D0%B5%D0%BD%D1%8C_%D1%81_%D0%B1%D0%B5%D1%80%D0%B5%D0%B3%D0%B0.jpg"
+              >80. citrin ↗</a
+            >
+            ·
+            <a
+              class="out"
+              target="_blank"
+              rel="noopener"
+              href="https://creativecommons.org/licenses/by-sa/3.0/"
+              >CC BY-SA 3.0 ↗</a
+            >
+          </p>
+          <p>
+            <img loading="lazy" src="81.webp" alt="" /><a
+              class="out"
+              target="_blank"
+              rel="noopener"
+              href="https://commons.wikimedia.org/wiki/File:%D0%92%D0%B5%D1%82%D0%BB%D0%B0%D0%BD%2C_%D1%80%D0%B5%D0%BA%D0%B0_%D0%92%D0%B8%D1%88%D0%B5%D1%80%D0%B0%2C_%D0%9F%D0%B5%D1%80%D0%BC%D1%81%D0%BA%D0%B8%D0%B9_%D0%BA%D1%80%D0%B0%D0%B9.jpg"
+              >81. Niklitov ↗</a
+            >
+            ·
+            <a
+              class="out"
+              target="_blank"
+              rel="noopener"
+              href="https://creativecommons.org/licenses/by-sa/4.0/"
+              >CC BY-SA 4.0 ↗</a
+            >
+          </p>
+          <p>
+            <img loading="lazy" src="84.webp" alt="" /><a
+              class="out"
+              target="_blank"
+              rel="noopener"
+              href="https://commons.wikimedia.org/wiki/File:%D0%A5%D1%80%D0%B5%D0%B1%D0%B5%D1%82_%D0%A2%D1%83%D0%BB%D1%8B%D0%BC.JPG"
+              >84. Kasimys ↗</a
+            >
+            ·
+            <a
+              class="out"
+              target="_blank"
+              rel="noopener"
+              href="https://creativecommons.org/licenses/by-sa/4.0/"
+              >CC BY-SA 4.0 ↗</a
+            >
+          </p>
+          <p>
+            <img loading="lazy" src="89.webp" alt="" /><a
+              class="out"
+              target="_blank"
+              rel="noopener"
+              href="https://commons.wikimedia.org/wiki/File:Kungur_asv2019-05_img06_Ice_Cave.jpg"
+              >89. A.Savin ↗</a
+            >
+            ·
+            <a
+              class="out"
+              target="_blank"
+              rel="noopener"
+              href="https://artlibre.org/licence/lal/en/"
+              >FAL ↗</a
+            >
+          </p>
+          <p>
+            <img loading="lazy" src="105.webp" alt="" /><a
+              class="out"
+              target="_blank"
+              rel="noopener"
+              href="https://commons.wikimedia.org/wiki/File:Vishera_River%2C_Perm_Krai.jpg"
+              >105. Niklitov ↗</a
+            >
+            ·
+            <a
+              class="out"
+              target="_blank"
+              rel="noopener"
+              href="https://creativecommons.org/licenses/by-sa/4.0/"
+              >CC BY-SA 4.0 ↗</a
+            >
+          </p>
+          <p>
+            <img loading="lazy" src="106.webp" alt="" /><a
+              class="out"
+              target="_blank"
+              rel="noopener"
+              href="https://commons.wikimedia.org/wiki/File:Hohlovka_%2821218680475%29.jpg"
+              >106. Aleksandr Zykov ↗</a
+            >
+            ·
+            <a
+              class="out"
+              target="_blank"
+              rel="noopener"
+              href="https://creativecommons.org/licenses/by-sa/2.0/"
+              >CC BY-SA 2.0 ↗</a
+            >
+          </p>
+          <p>
+            <img loading="lazy" src="108.webp" alt="" /><a
+              class="out"
+              target="_blank"
+              rel="noopener"
+              href="https://commons.wikimedia.org/wiki/File:%D0%A3%D1%82%D1%80%D0%BE_%D0%BD%D0%B0_%D0%A3%D1%81%D1%8C%D0%B2%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D1%85_%D1%81%D1%82%D0%BE%D0%BB%D0%B1%D0%B0%D1%85.jpg"
+              >108. Aleksandr Chazov ↗</a
+            >
+            ·
+            <a
+              class="out"
+              target="_blank"
+              rel="noopener"
+              href="https://creativecommons.org/licenses/by-sa/4.0/"
+              >CC BY-SA 4.0 ↗</a
+            >
+          </p>
+          <p>
+            <img loading="lazy" src="121.webp" alt="" /><a
+              class="out"
+              target="_blank"
+              rel="noopener"
+              href="https://commons.wikimedia.org/wiki/File:Lukoil-PNOS.jpg"
+              >121. Мастер Снов ↗</a
+            >
+            ·
+            <a
+              class="out"
+              target="_blank"
+              rel="noopener"
+              href="https://creativecommons.org/publicdomain/mark/1.0/"
+              >Public domain ↗</a
+            >
+          </p>
+          <p>
+            <img loading="lazy" src="122.webp" alt="" /><a
+              class="out"
+              target="_blank"
+              rel="noopener"
+              href="https://commons.wikimedia.org/wiki/File:%D0%A1%D0%B8%D0%B4%D1%8F%D1%89%D0%B8%D0%B9_%D0%98%D0%B8%D1%81%D1%83%D1%81_%D0%A5%D1%80%D0%B8%D1%81%D1%82%D0%BE%D1%81%2C_%D0%BF%D0%B5%D1%80%D0%BC%D1%81%D0%BA%D0%B0%D1%8F_%D0%B4%D0%B5%D1%80%D0%B5%D0%B2%D1%8F%D0%BD%D0%BD%D0%B0%D1%8F_%D1%81%D0%BA%D1%83%D0%BB%D1%8C%D0%BF%D1%82%D1%83%D1%80%D0%B0.jpg"
+              >122. E2v ↗</a
+            >
+            ·
+            <a
+              class="out"
+              target="_blank"
+              rel="noopener"
+              href="https://creativecommons.org/licenses/by-sa/3.0/"
+              >CC BY-SA 3.0 ↗</a
+            >
+          </p>
+          <p>
+            <img loading="lazy" src="126.webp" alt="" /><a
+              class="out"
+              target="_blank"
+              rel="noopener"
+              href="https://commons.wikimedia.org/wiki/File:Elk-headed_man_on_the_lizard.jpg"
+              >126. Yhunter ↗</a
+            >
+            ·
+            <a
+              class="out"
+              target="_blank"
+              rel="noopener"
+              href="https://creativecommons.org/licenses/by-sa/4.0/"
+              >CC BY-SA 4.0 ↗</a
+            >
+          </p>
+          <p>
+            <img loading="lazy" src="130.webp" alt="" /><a
+              class="out"
+              target="_blank"
+              rel="noopener"
+              href="https://commons.wikimedia.org/wiki/File:%D0%9F%D0%B5%D1%80%D0%BC%D1%81%D0%BA%D0%B8%D0%B5_%D0%BF%D0%BE%D1%81%D0%B8%D0%BA%D1%83%D0%BD%D1%87%D0%B8%D0%BA%D0%B8.jpg"
+              >130. Тара-Амингу ↗</a
+            >
+            ·
+            <a
+              class="out"
+              target="_blank"
+              rel="noopener"
+              href="https://creativecommons.org/licenses/by/4.0/"
+              >CC BY 4.0 ↗</a
+            >
+          </p>
+          <p>
+            <img loading="lazy" src="133.webp" alt="" /><a
+              class="out"
+              target="_blank"
+              rel="noopener"
+              href="https://commons.wikimedia.org/wiki/File:%D0%9F%D0%B5%D1%80%D0%BC%D1%81%D0%BA%D0%B8%D0%B9_%D1%82%D0%B5%D0%B0%D1%82%D1%80_%D0%BE%D0%BF%D0%B5%D1%80%D1%8B_%D0%B8_%D0%B1%D0%B0%D0%BB%D0%B5%D1%82%D0%B0._%D0%A4%D0%B0%D1%81%D0%B0%D0%B4.jpg"
+              >133. Luchsvet ↗</a
+            >
+            ·
+            <a
+              class="out"
+              target="_blank"
+              rel="noopener"
+              href="https://creativecommons.org/licenses/by-sa/4.0/"
+              >CC BY-SA 4.0 ↗</a
+            >
+          </p>
+          <p>
+            <img loading="lazy" src="134.webp" alt="" /><a
+              class="out"
+              target="_blank"
+              rel="noopener"
+              href="https://commons.wikimedia.org/wiki/File:Perm_Opera_and_Ballet_Theatre_%281910-s%29.jpg"
+              >134. Автор неизвестен ↗</a
+            >
+            ·
+            <a
+              class="out"
+              target="_blank"
+              rel="noopener"
+              href="https://creativecommons.org/publicdomain/mark/1.0/"
+              >Public domain ↗</a
+            >
+          </p>
+          <p>
+            <img loading="lazy" src="137.webp" alt="" /><a
+              class="out"
+              target="_blank"
+              rel="noopener"
+              href="https://commons.wikimedia.org/wiki/File:Esplanade_in_Perm_%282023%29_2.jpg"
+              >137. Lumaca ↗</a
+            >
+            ·
+            <a
+              class="out"
+              target="_blank"
+              rel="noopener"
+              href="https://creativecommons.org/licenses/by-sa/4.0/"
+              >CC BY-SA 4.0 ↗</a
+            >
+          </p>
+          <p>
+            <img loading="lazy" src="160.webp" alt="" /><a
+              class="out"
+              target="_blank"
+              rel="noopener"
+              href="https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B5%D0%B4%D0%B2%D0%B5%D0%B4%D1%8C_%D1%81%D0%B8%D0%BC%D0%B2%D0%BE%D0%BB_%D0%9F%D0%B5%D1%80%D0%BC%D0%B8_%D0%BE%D0%BA%D0%BE%D0%BB%D0%BE_%D0%B0%D1%8D%D1%80%D0%BE%D0%BF%D0%BE%D1%80%D1%82%D0%B0.jpg"
+              >160. A.Morgunovskaya ↗</a
+            >
+            ·
+            <a
+              class="out"
+              target="_blank"
+              rel="noopener"
+              href="https://creativecommons.org/licenses/by-sa/4.0/"
+              >CC BY-SA 4.0 ↗</a
+            >
+          </p>
+          <p>
+            <img loading="lazy" src="195.webp" alt="" /><a
+              class="out"
+              target="_blank"
+              rel="noopener"
+              href="https://commons.wikimedia.org/wiki/File:Views_of_Perm_%28March_2024%29_-_5.jpg"
+              >195. Vyacheslav Bukharov ↗</a
+            >
+            ·
+            <a
+              class="out"
+              target="_blank"
+              rel="noopener"
+              href="https://creativecommons.org/licenses/by-sa/4.0/"
+              >CC BY-SA 4.0 ↗</a
+            >
+          </p>
+          <p>
+            <img loading="lazy" src="199.webp" alt="" /><a
+              class="out"
+              target="_blank"
+              rel="noopener"
+              href="https://commons.wikimedia.org/wiki/File:Central_Embankment_in_Perm_%28night_view%29_1.jpg"
+              >199. Lumaca ↗</a
+            >
+            ·
+            <a
+              class="out"
+              target="_blank"
+              rel="noopener"
+              href="https://creativecommons.org/licenses/by-sa/4.0/"
+              >CC BY-SA 4.0 ↗</a
+            >
+          </p>
+          <p>
+            <img loading="lazy" src="213.webp" alt="" /><a
+              class="out"
+              target="_blank"
+              rel="noopener"
+              href="https://commons.wikimedia.org/wiki/File:%D0%9D%D0%B0%D0%B1%D0%B5%D1%80%D0%B5%D0%B6%D0%BD%D0%B0%D1%8F_%D0%9A%D0%B0%D0%BC%D1%8B_%D0%B2_%D0%9F%D0%B5%D1%80%D0%BC%D0%B8_%D0%B8_%D0%9A%D0%BE%D0%BC%D0%BC%D1%83%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D0%BC%D0%BE%D1%81%D1%82.jpg"
+              >213. Lumaca ↗</a
+            >
+            ·
+            <a
+              class="out"
+              target="_blank"
+              rel="noopener"
+              href="https://creativecommons.org/licenses/by-sa/4.0/"
+              >CC BY-SA 4.0 ↗</a
+            >
+          </p>
+          <p>
+            <img loading="lazy" src="375.webp" alt="" /><a
+              class="out"
+              target="_blank"
+              rel="noopener"
+              href="https://commons.wikimedia.org/wiki/File:%D0%A1%D1%87%D0%B0%D1%81%D1%82%D1%8C%D0%B5_%D0%BD%D0%B5_%D0%B7%D0%B0_%D0%B3%D0%BE%D1%80%D0%B0%D0%BC%D0%B8_%28%D0%9F%D0%B5%D1%80%D0%BC%D1%8C%29.jpg"
+              >375. Lumaca ↗</a
+            >
+            ·
+            <a
+              class="out"
+              target="_blank"
+              rel="noopener"
+              href="https://creativecommons.org/licenses/by-sa/4.0/"
+              >CC BY-SA 4.0 ↗</a
+            >
+          </p>
+          <p>
+            <img loading="lazy" src="387.webp" alt="" /><a
+              class="out"
+              target="_blank"
+              rel="noopener"
+              href="https://commons.wikimedia.org/wiki/File:%D0%9F%D1%80%D0%B8%D0%BC%D0%B5%D1%80_%D1%80%D0%B5%D0%B0%D0%BB%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D0%B8_%D1%81%D0%B2%D0%B5%D1%82%D0%BE%D0%B2%D0%BE%D0%B3%D0%BE_%D0%BC%D0%B0%D1%81%D1%82%D0%B5%D1%80-%D0%BF%D0%BB%D0%B0%D0%BD%D0%B0_%D0%B3%D0%BE%D1%80%D0%BE%D0%B4%D0%B0.jpg"
+              >387. MTELECTRO ↗</a
+            >
+            ·
+            <a
+              class="out"
+              target="_blank"
+              rel="noopener"
+              href="https://creativecommons.org/publicdomain/zero/1.0/"
+              >CC0 ↗</a
+            >
+          </p>
+          <p>
+            <img loading="lazy" src="390.webp" alt="" /><a
+              class="out"
+              target="_blank"
+              rel="noopener"
+              href="https://commons.wikimedia.org/wiki/File:Views_of_Perm_%28July_2024%29_-_13.jpg"
+              >390. Vyacheslav Bukharov ↗</a
+            >
+            ·
+            <a
+              class="out"
+              target="_blank"
+              rel="noopener"
+              href="https://creativecommons.org/licenses/by-sa/4.0/"
+              >CC BY-SA 4.0 ↗</a
+            >
+          </p>
+        </details>
+        <p>
+          Монтаж и титры видеорассказов — PERM, 2026. Оба ролика доступны по
+          <a
+            class="out"
+            target="_blank"
+            rel="noopener"
+            href="https://creativecommons.org/licenses/by-sa/4.0/"
+            >CC BY-SA 4.0 ↗</a
+          >. Кадры в порядке показа по номерам списка выше. Город — 0, 134, 133,
+          137, 195, 199. Природа — 108, 71, 73, 81, 80, 105.
+        </p>
+      </section>
+    </main>
+    <footer>
+      <div>
+        <a class="logo" href="index.html"
+          ><img src="perm.svg" alt="" />PERM</a
+        >
+        <p>
+          PERM © 2026<br />Учебный проект.<br />Автор: Качаев Лев, II А курс.
+        </p>
+      </div>
+      <div>
+        <a href="index.html">Главная</a><a href="history.html">История</a
+        ><a href="places.html">Достопримечательности</a
+        ><a href="culture.html">Культура</a><a href="nature.html">Природа</a
+        ><a href="routes.html">Маршруты</a
+        ><a href="identity.html">Пермский характер</a
+        ><a href="gallery.html" aria-current="page">Галерея</a
+        ><a href="contacts.html">Контакты</a
+        ><a href="gallery.html#sources">Источники</a>
+      </div>
+      <a href="#top" aria-label="Наверх">↑</a>
+    </footer>
+  </body>
+</html>

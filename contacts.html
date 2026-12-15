@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Об авторе — PERM 1.0</title>
+    <meta
+      name="description"
+      content="Пермь и Пермский край • Учебный проект 2026 года"
+    />
+    <link rel="icon" href="perm.svg" />
+    <link rel="stylesheet" href="leaflet.css" />
+    <script defer src="leaflet.js"></script>
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="main.js"></script>
+    <script defer src="map.js"></script>
+    <script defer src="feedback.js"></script>
+  </head>
+  <body id="top">
+    <header>
+      <a class="logo" href="index.html"
+        ><img src="perm.svg" alt="" />PERM</a
+      >
+      <nav>
+        <a href="index.html">Главная</a><a href="history.html">История</a
+        ><a href="places.html">Достопримечательности</a
+        ><a href="culture.html">Культура</a><a href="nature.html">Природа</a
+        ><a href="routes.html">Маршруты</a><a href="gallery.html">Галерея</a>
+      </nav>
+      <div class="actions">
+        <a href="contacts.html#atlas"
+          ><svg
+            width="20"
+            height="22"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+          >
+            <path d="M20 10q0 5-8 12Q4 15 4 10a8 8 0 1 1 16 0Z" />
+            <circle cx="12" cy="10" r="2.7" /></svg
+          ><b>Карта</b></a
+        ><button aria-expanded="false" aria-label="Меню" id="toggle">
+          <i></i><i></i>
+        </button>
+      </div>
+      <div id="menu" hidden>
+        <a href="index.html">Главная</a><a href="history.html">История</a
+        ><a href="places.html">Достопримечательности</a
+        ><a href="culture.html">Культура</a><a href="nature.html">Природа</a
+        ><a href="routes.html">Маршруты</a
+        ><a href="identity.html">Пермский характер</a
+        ><a href="gallery.html">Галерея</a
+        ><a href="contacts.html" aria-current="page">Контакты</a>
+      </div>
+    </header>
+    <main>
+      <div
+        class="sub"
+        style="--image: url(&quot;199.webp&quot;)"
+      >
+        <small>PERM 1.0 &nbsp; / &nbsp; Контакты</small>
+        <h1>Об авторе</h1>
+        <p>Пермь и Пермский край • Учебный проект 2026 года</p>
+      </div>
+      <section class="wrap reveal">
+        <small></small>
+        <h2>Контакты</h2>
+        <div class="split">
+          <div>
+            <h3>Качаев Лев</h3>
+            <p>Студент II А курса<br />Автор учебного проекта PERM.</p>
+            <p>
+              PERM — учебный информационный проект, посвящённый истории,
+              культуре, достопримечательностям и природному наследию Перми и
+              Пермского края.
+            </p>
+            <a class="out" href="mailto:levaleksandrovich2109@gmail.com"
+              >levaleksandrovich2109@gmail.com</a
+            >
+          </div>
+          <form>
+            <h3>Оставить отзыв</h3>
+            <label
+              >Имя<input
+                name="name"
+                required
+                maxlength="70"
+                autocomplete="given-name"
+                pattern=".*\S.*" /></label
+            ><label hidden
+              >Сайт<input name="website" tabindex="-1" autocomplete="off"
+            /></label>
+            <fieldset>
+              <legend>Оценка</legend>
+              <label
+                ><input
+                  type="radio"
+                  name="rating"
+                  value="1"
+                  required
+                  aria-label="1 из 5"
+                /><span>★</span></label
+              ><label
+                ><input
+                  type="radio"
+                  name="rating"
+                  value="2"
+                  required
+                  aria-label="2 из 5"
+                /><span>★</span></label
+              ><label
+                ><input
+                  type="radio"
+                  name="rating"
+                  value="3"
+                  required
+                  aria-label="3 из 5"
+                /><span>★</span></label
+              ><label
+                ><input
+                  type="radio"
+                  name="rating"
+                  value="4"
+                  required
+                  aria-label="4 из 5"
+                /><span>★</span></label
+              ><label
+                ><input
+                  type="radio"
+                  name="rating"
+                  value="5"
+                  required
+                  aria-label="5 из 5"
+                /><span>★</span></label
+              >
+            </fieldset>
+            <label
+              >Текст отзыва<textarea
+                name="message"
+                minlength="5"
+                maxlength="1800"
+                rows="4"
+                required
+                placeholder="От 5 символов, без ссылок"
+              ></textarea>
+            </label>
+            <p>Отзыв получит автор проекта. Публикации на сайте не будет.</p>
+            <button class="cta">Отправить отзыв</button>
+            <p role="status"></p>
+          </form>
+        </div>
+      </section>
+      <section id="atlas" class="wrap reveal">
+        <small>Выберите категорию и точку</small>
+        <h2>Карта Перми и края</h2>
+        <div class="filters" id="layers"></div>
+        <div id="map" aria-label="Интерактивная карта Перми"></div>
+        <div id="pins"></div>
+        <a
+          class="out"
+          target="_blank"
+          rel="noopener"
+          href="https://yandex.ru/maps/?text=%D0%9F%D0%B5%D1%80%D0%BC%D1%8C"
+          >Открыть Яндекс Карты ↗</a
+        >
+      </section>
+    </main>
+    <footer>
+      <div>
+        <a class="logo" href="index.html"
+          ><img src="perm.svg" alt="" />PERM</a
+        >
+        <p>
+          PERM © 2026<br />Учебный проект.<br />Автор: Качаев Лев, II А курс.
+        </p>
+      </div>
+      <div>
+        <a href="index.html">Главная</a><a href="history.html">История</a
+        ><a href="places.html">Достопримечательности</a
+        ><a href="culture.html">Культура</a><a href="nature.html">Природа</a
+        ><a href="routes.html">Маршруты</a
+        ><a href="identity.html">Пермский характер</a
+        ><a href="gallery.html">Галерея</a
+        ><a href="contacts.html" aria-current="page">Контакты</a
+        ><a href="gallery.html#sources">Источники</a>
+      </div>
+      <a href="#top" aria-label="Наверх">↑</a>
+    </footer>
+  </body>
+</html>
